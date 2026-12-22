@@ -133,5 +133,5 @@ All 16 standard test cases pass (`./main.py --verify` and `pytest -v`):
 | :--- | :--- | :--- |
 | **Indexing & Ranking Lead** | **Lenard Magat** | Built `CustomHashMap`, `PositionalInvertedIndex`, `merge_sort`, TF-IDF / BM25 / Hybrid ranking strategies, request pipeline architecture, Docker setup, and GitHub Actions executable builds. |
 | **Autocomplete & Autocorrect Lead** | *[Member 2]* | Implemented `PrefixTrie`, `BinaryHeap` top-$K$ selection, rolling-row Levenshtein / Damerau-Levenshtein DP, and `BKTree` typo lookup. |
-| **GUI Developer** | *[Member 3]* | Built the Tkinter desktop interface and web UI (search bar, live suggestion dropdown, *"Did you mean?"* prompt, highlighted document viewer, and score breakdown table). |
-| **Documentation & Testing Lead** | *[Member 4 & Member 5]* | Verified all test cases against `dataset/STANDARD_TEST_CASES.md`, wrote unit and integration tests, and prepared the documentation paper. |
+| **GUI Developer** | *[Josther Miguel D, Malaya]* | Built the Tkinter desktop interface and web UI (search bar, live suggestion dropdown, *"Did you mean?"* prompt, highlighted document viewer, and score breakdown table). |
+| **Documentation & Testing Lead** | *[Richter Ice F. Hernandez & Member 5]* | Verified all test cases against `dataset/STANDARD_TEST_CASES.md`, wrote unit and integration tests, and prepared the documentation paper. |
